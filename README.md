@@ -4,13 +4,13 @@ Public builds of **Streamora TV**, the IPTV player for Amazon Fire TV devices (p
 
 ## Download
 
-In the **Downloader** app, enter:
+In the **Downloader** app, enter the code:
 
 ```
-streamoraiptvplayer.com/apk
+4558089
 ```
 
-It always points to the newest release. The direct link is:
+or the address `streamoraiptvplayer.com/apk`. Both always point to the newest release. The direct link is:
 
 https://github.com/geeksnet22/iptv-streamer-firestick-releases/releases/latest/download/firestick-iptv-app.apk
 
@@ -20,7 +20,7 @@ Older versions and what changed in each are on the [Releases](https://github.com
 
 1. Install **Downloader** from the Amazon Appstore.
 2. Open **Settings → My Fire TV → Developer Options → Install unknown apps** and turn it on for Downloader.
-3. In Downloader, enter `streamoraiptvplayer.com/apk`, then install.
+3. In Downloader, enter the code `4558089` (or `streamoraiptvplayer.com/apk`), then install.
 4. To update, do the same again. Installing over the old app keeps your playlists and settings. The app also tells you when a newer version is out.
 
 ## Website
