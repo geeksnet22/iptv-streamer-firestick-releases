@@ -16,6 +16,12 @@ https://github.com/geeksnet22/iptv-streamer-firestick-releases/releases/latest/d
 
 Older versions and what changed in each are on the [Releases](https://github.com/geeksnet22/iptv-streamer-firestick-releases/releases) page.
 
+## Which Fire TV app do I need?
+
+This app needs **Fire OS 6 or later**: Fire TV Stick 3rd Gen, Lite, 4K and 4K Max, Fire TV Cube, and TVs with Fire TV built in. To see your version, open **Settings → My Fire TV → About**.
+
+On **Fire OS 5** (for example the Fire TV Stick 2nd Gen) this app shows "There was a problem parsing the package". Install **Streamora Legacy** instead: Downloader code `3179931` or `streamoraiptvplayer.com/legacy` ([releases](https://github.com/geeksnet22/iptv-streamer-firestick-legacy-releases/releases)).
+
 ## Install on a Fire TV
 
 1. Install **Downloader** from the Amazon Appstore.
